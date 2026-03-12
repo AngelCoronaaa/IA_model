@@ -1,0 +1,10 @@
+{
+    "braulio": {
+        "nombre_completo": "Josue Alejandro",
+        "cuenta": "1029384756"
+    },
+    "ejemplo": {
+        "nombre_completo": "Persona de Ejemplo",
+        "cuenta": "000000000"
+    }
+}
